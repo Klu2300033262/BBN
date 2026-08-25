@@ -1,0 +1,122 @@
+/* Sidebar Container */
+.admin-sidebar {
+    width: 260px;
+    height: 100vh;
+    background: linear-gradient(to bottom, #1E3A8A, #1E40AF);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    box-shadow: 4px 0 10px rgba(0, 0, 0, 0.2);
+    position: fixed; /* Keep sidebar fixed */
+    left: 0;
+    top: 0;
+    bottom: 0;
+    overflow-y: auto;
+}
+
+/* Sidebar Title */
+.admin-sidebar-title {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+    color:white;
+}
+.admin-sidebar-icon {
+    font-size: 1.5rem;
+    margin-top: 2px;
+}
+
+/* Navigation */
+.admin-sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Sidebar Items */
+.admin-sidebar-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    font-size: 18px;
+    background: rgba(255, 255, 255, 0.1);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.3s;
+    text-align: left;
+}
+
+.admin-sidebar-item:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(1.05);
+}
+
+/* Logout Button */
+.admin-sidebar-logout {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    font-size: 18px;
+    background: #E63946;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.3s;
+    margin-top: auto;
+}
+
+.admin-sidebar-logout:hover {
+    background: #D62839;
+    transform: scale(1.05);
+}
+
+/* Adjust Main Content to Avoid Overlapping */
+.admin-content {
+    margin-left: 260px; /* Same width as sidebar */
+    padding: 20px;
+    flex: 1;
+    height: 100vh;
+    overflow-y: auto;
+}
+
+.admin-sidebar-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.admin-sidebar-submenu {
+    display: flex;
+    flex-direction: column;
+    padding-left: 20px;
+}
+
+.admin-sidebar-subitem {
+    background: none;
+    border: none;
+    color: white;
+    padding: 8px 15px;
+    text-align: left;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+.admin-sidebar-subitem:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.chevron {
+    margin-left: auto;
+    transition: transform 0.3s;
+}
+
+.rotate {
+    transform: rotate(180deg);
+}

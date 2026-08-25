@@ -1,0 +1,13 @@
+[
+  {
+    "id": 2,
+    "photo": "http://localhost:5000//1735885002624.jpg",
+    "batch": "y22",
+    "full_name": "Pidikiti Sathwik",
+    "designation": "Technical Lead",
+    "about": "team leader",
+    "linkedin_link": "https://www.linkedin.com/in/pidikiti-sathwik/",
+    "github_link": "https://github.com/Sathwikofficial",
+    "outlook_email": "2200033249@kluniversity.in"
+  }
+]

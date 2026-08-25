@@ -1,0 +1,387 @@
+/* General Styles */
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, #e3f2fd, #bbdefb);
+}
+
+.landing-page {
+    text-align: center;
+}
+
+/* Hero Section with Parallax */
+.hero-section {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.hero-video {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.7);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 15px;
+    animation: float 4s ease-in-out infinite;
+    color: white;
+}
+
+.hero-title {
+    font-size: 4em;
+    font-weight: 700;
+    text-shadow: 0 4px 8px rgba(255, 255, 255, 0.7);
+}
+
+.hero-subtitle {
+    font-size: 2em;
+    font-weight: 300;
+    opacity: 0.9;
+    margin-top: 2px;
+}
+
+.cta-button {
+    padding: 15px 35px;
+    font-size: 1.2em;
+    color: #fff;
+    background: linear-gradient(135deg, #2196f3, #21cbf3); /* Blue gradient */
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    box-shadow: 0 8px 20px rgba(33, 203, 243, 0.4);
+}
+
+.cta-button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 12px 25px rgba(33, 203, 243, 0.6);
+}
+
+/* Features Section */
+.features-section {
+    background: #f8f9fa;
+    padding: 50px 20px;
+}
+
+.section-title {
+    font-size: 2.5em;
+    margin-bottom: 30px;
+}
+
+.features-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.feature-item {
+    background: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    padding: 20px;
+    width: 300px;
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.feature-item h3 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.feature-item p {
+    font-size: 1.2em;
+    color: #555;
+}
+
+/* Add CSS for the images inside each feature */
+.feature-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    transition: transform 0.5s ease-in-out;
+}
+
+.feature-item:hover .feature-image {
+    transform: scale(1.05); /* Zooms the image slightly when hovered */
+}
+
+/* Testimonials Section */
+.testimonials-section {
+    background: #f8f9fa;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2.5em;
+    margin-bottom: 30px;
+    color: #333;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.testimonials-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    animation: fadeInUp 1s ease-in-out;
+}
+
+.testimonial-item {
+    background: #fff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    padding: 30px;
+    width: 300px;
+    max-width: 100%;
+    text-align: center;
+    font-style: italic;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+}
+
+.testimonial-item p {
+    font-size: 1.1em;
+    line-height: 1.5;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.testimonial-item h4 {
+    font-size: 1.2em;
+    font-weight: 600;
+    color: #333;
+    margin-top: 15px;
+    text-transform: uppercase;
+}
+
+.testimonial-item::before {
+    content: '"';
+    font-size: 3em;
+    color: #ff851b;
+    position: absolute;
+    top: -30px;
+    left: 20px;
+}
+
+.testimonial-item::after {
+    content: '"';
+    font-size: 3em;
+    color: #ff851b;
+    position: absolute;
+    bottom: -30px;
+    right: 20px;
+}
+
+/* Footer Section */
+.footer-section {
+    background-color: #212121; /* Dark background color */
+    color: #fff; /* White text color */
+    padding: 40px 20px; /* Add more space around the footer */
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+  }
+.footer-section p {
+    margin: 0;
+    font-size: 0.9em;
+}
+
+.social-media-icons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 10px;
+  }
+  
+  .social-icon {
+    font-size: 30px;
+    color: #fbfbfb;
+    transition: color 0.3s ease;
+  }
+  
+  .social-icon:hover {
+    color: #0077b5; /* Change to the color of your choice */
+  }
+
+  .footer-text {
+    font-size: 16px;
+    margin-top: 20px;
+    font-weight: 300;
+    color: #ccc; /* Light gray text color */
+  }
+  
+  @media (max-width: 768px) {
+    .social-media-icons {
+      flex-direction: column;
+      gap: 15px;
+    }
+    .footer-text {
+      font-size: 14px;
+    }
+  }
+  
+
+/* Keyframes */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+.scrolling-text {
+    background-color: rgb(246, 246, 246);
+    color: black;
+    padding: 2px 0;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+  
+  .scrolling-text p {
+    display: inline-block;
+    animation: scroll-text 15s linear infinite;
+  }
+  
+  @keyframes scroll-text {
+    from {
+      transform: translateX(100%);
+    }
+    to {
+      transform: translateX(-100%);
+    }
+  }
+  
+  .counter {
+    font-size: 2em;
+    font-weight: bold;
+    color: #ff851b;
+    transition: all 0.5s ease-in-out;
+}
+/* Add glow effect for section titles */
+.section-title {
+    font-size: 2.5em;
+    margin-bottom: 30px;
+    color: #333;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px rgba(0, 123, 255, 0.3);
+    transition: text-shadow 0.4s ease;
+}
+
+.section-title:hover {
+    text-shadow: 0 0 20px rgba(0, 123, 255, 0.6);
+}
+
+/* Enhance CTA Button */
+.cta-button {
+    padding: 15px 35px;
+    font-size: 1.2em;
+    color: #fff;
+    background: linear-gradient(135deg, #00e5ff, #448aff); /* Matches navbar theme */
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    box-shadow: 0 8px 20px rgba(0, 229, 255, 0.4); /* Glow effect */
+}
+
+.cta-button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 12px 25px rgba(0, 229, 255, 0.6);
+}
+
+
+/* Floating Animation for Feature Cards */
+.feature-item {
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    padding: 20px;
+    width: 300px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.feature-item:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Testimonials Slide-in Animation */
+.testimonial-item {
+    animation: fadeInUp 1s ease-in-out;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial-item:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+/* Add gentle animation to counter */
+.counter {
+    font-size: 2.2em;
+    font-weight: bold;
+    color: #ff851b;
+    transition: all 0.4s ease-in-out;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+/* Smooth Fade-In for Sections */
+.landing-page > div {
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Optional: Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}

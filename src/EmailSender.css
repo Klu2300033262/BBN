@@ -1,0 +1,60 @@
+.email-container {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 10px;
+    background: #f9f9f9;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  
+  h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+  }
+  
+  .email-input,
+  .email-textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+  }
+  
+  .email-textarea {
+    height: 120px;
+    resize: none;
+  }
+  
+  .email-button {
+    width: 100%;
+    padding: 10px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  .email-button:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+  }
+  
+  .email-message {
+    margin-top: 10px;
+    font-size: 14px;
+    color: red;
+  }
+  
+  .email-message.success {
+    color: green;
+  }
+  
+  .email-message.error {
+    color: red;
+  }
+  

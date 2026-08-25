@@ -1,0 +1,88 @@
+.addEventContainer {
+    width: 100%;
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .addEventHeader {
+    text-align: center;
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  .addEventForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .addEventInput,
+  .addEventTextarea,
+  .addEventFileInput {
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: all 0.3s ease;
+  }
+  
+  .addEventInput:focus,
+  .addEventTextarea:focus,
+  .addEventFileInput:focus {
+    border-color: #007bff;
+  }
+  
+  .addEventTextarea {
+    resize: vertical;
+    min-height: 120px;
+  }
+  
+  .addEventButton {
+    padding: 12px;
+    font-size: 1rem;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .addEventButton:hover {
+    background-color: #0056b3;
+  }
+  
+  .addEventFileInput {
+    padding: 8px;
+    background-color: #f0f0f0;
+    border: none;
+    margin-top: 10px;
+  }
+  
+  .addEventFileInput:focus {
+    border-color: transparent;
+    background-color: #e6e6e6;
+  }
+  
+  .addEventInput::placeholder,
+  .addEventTextarea::placeholder {
+    color: #888;
+  }
+  
+  .addEventFormGroup {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .addEventFormGroup label {
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+    color: #555;
+  }
+  

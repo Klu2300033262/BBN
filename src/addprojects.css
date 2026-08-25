@@ -1,0 +1,278 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+    
+}
+
+/* Container for the Form */
+.add-project-container {
+    padding: 40px;
+    max-width: 800px;
+    margin: 50px auto;
+    background: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease-in-out;
+}
+
+.add-project-container:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.add-project-container h2 {
+    font-size: 2rem;
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Form Inputs */
+.add-project-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.add-project-form label {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+.add-project-form input,
+.add-project-form textarea,
+.add-project-form select {
+    padding: 12px;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.add-project-form input:focus,
+.add-project-form textarea:focus,
+.add-project-form select:focus {
+    border-color: #007bff;
+}
+
+.add-project-form textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+/* Team Member Section */
+.team-member-section h4 {
+    font-size: 1.5rem;
+    color: #444;
+    margin-bottom: 10px;
+}
+
+.team-member {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.team-member input {
+    flex: 1;
+}
+
+.team-member button {
+    padding: 8px 15px;
+    background-color: #ff4c4c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.team-member button:hover {
+    background-color: #e03e3e;
+}
+
+/* Add Team Member Button */
+.add-team-btn {
+    padding: 10px 20px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.add-team-btn:hover {
+    background-color: #218838;
+}
+
+/* Submit Button */
+.submit-btn {
+    padding: 12px 25px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #0056b3;
+}
+
+/* Message Display */
+.message {
+    margin-top: 20px;
+    font-size: 1.1rem;
+    text-align: center;
+    color: #333;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .add-project-container {
+        padding: 20px;
+    }
+
+    .add-project-form input,
+    .add-project-form textarea,
+    .add-project-form select {
+        font-size: 0.9rem;
+    }
+
+    .team-member-section h4 {
+        font-size: 1.3rem;
+    }
+
+    .team-member {
+        flex-direction: column;
+    }
+
+    .submit-btn {
+        font-size: 1rem;
+    }
+}
+
+
+/* addprojects.css */
+
+/* Container for the entire form */
+.add-projects-container {
+    padding: 30px;
+    max-width: 600px;
+    margin: 50px auto;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Title style */
+.add-projects-container h2 {
+    text-align: center;
+    font-size: 28px;
+    color: #4b5c6b;
+    margin-bottom: 20px;
+}
+
+/* Form element styles */
+.add-projects-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Label styles */
+.add-projects-form label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* Input and Textarea styles */
+.add-projects-form input,
+.add-projects-form select,
+.add-projects-form textarea {
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Focus effect for input fields */
+.add-projects-form input:focus,
+.add-projects-form select:focus,
+.add-projects-form textarea:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+/* Button styles */
+.add-projects-form button {
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Button hover effect */
+.add-projects-form button:hover {
+    background-color: #0056b3;
+}
+
+/* Team members section */
+.team-section {
+    margin-bottom: 20px;
+}
+
+.team-section h4 {
+    font-size: 20px;
+    color: #4b5c6b;
+    margin-bottom: 10px;
+}
+
+.team-member {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.team-member input {
+    width: 48%;
+}
+
+.team-member button {
+    background-color: #dc3545;
+    color: white;
+}
+
+.team-member button:hover {
+    background-color: #c82333;
+}
+
+/* Message display */
+.message {
+    text-align: center;
+    font-size: 16px;
+    color: #28a745;
+    margin-top: 20px;
+}
+
+.message.error {
+    color: #dc3545;
+}

@@ -1,0 +1,79 @@
+/* Navbar.css */
+.navbar {
+	background: linear-gradient(90deg, rgb(15, 219, 255), #689bfa); /* Professional gradient with blue tones */
+	height: 90px; /* Increased navbar height */
+	display: flex;
+	align-items: center; /* Vertically center items */
+	justify-content: center; /* Horizontally center items */
+	margin: 0; /* No space at the top */
+	box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+	position: sticky;
+	top: 0;
+	z-index: 1000;
+}
+
+.navbar-nav {
+	list-style-type: none;
+	display: flex;
+	margin: 0;
+	padding: 0;
+}
+
+.nav-item {
+	margin: 0 20px; /* Slightly increased spacing for better layout */
+}
+
+.nav-link {
+	text-decoration: none;
+	color: black; /* Professional black text */
+	font-size: 25px;
+	font-family: 'Poppins', sans-serif; /* Modern and professional font */
+	font-weight: 600; /* Semi-bold for emphasis */
+	transition: color 0.3s ease, transform 0.3s ease; /* Smooth transitions */
+	padding-bottom: 4px;
+	border-bottom: 2px solid transparent;
+}
+
+.nav-item.active .nav-link {
+	color: white; /* Bright green for active links */
+	border-bottom: 3px solid #06a2bd; /* Underline active links */
+	padding-bottom: 6px; /* Add space for underline */
+}
+
+.navbar-nav .nav-item:hover .nav-link {
+	color: #555; /* Subtle hover color */
+	transform: scale(1.1); /* Slightly enlarge on hover */
+	border-bottom-color: #06a2bd;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+	.navbar {
+		flex-direction: column; /* Stack items vertically */
+		height: auto; /* Adjust height for smaller screens */
+		padding: 15px; /* Adjust padding */
+	}
+
+	.nav-item {
+		margin: 10px 0; /* Adjust spacing */
+	}
+
+	.nav-link {
+		font-size: 16px; /* Slightly smaller text */
+	}
+}
+
+.navbar-left {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	width: 55%;
+}
+
+.navbar-logo {
+	height: 70px;
+	width: auto;
+	margin-left: 1%;
+	border-radius: 50%; /* Space between logo and navbar items */
+	box-shadow: 0 0 0 3px rgba(0, 229, 255, 0.3);
+}
